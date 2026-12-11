@@ -4,9 +4,17 @@ YouTube Music'i ikinci ekranda veya yarım/dar Chrome pencerelerinde okunaklı v
 
 ![Bölünmüş ekran görünümü](screenshots/split-screen.jpg)
 
-| Yarım Ekran | Dar Pencere |
+## Önce / Sonra
+
+### Yarım Ekran
+| Önce | Sonra |
 | :---: | :---: |
-| ![Yarım ekran](screenshots/half-screen.jpg) | ![Dar pencere](screenshots/narrow.jpg) |
+| ![Yarım ekran önce](screenshots/before-half-screen.jpg) | ![Yarım ekran sonra](screenshots/half-screen.jpg) |
+
+### Dar Pencere
+| Önce | Sonra |
+| :---: | :---: |
+| ![Dar pencere önce](screenshots/before-narrow.jpg) | ![Dar pencere sonra](screenshots/narrow.jpg) |
 
 ## Özellikler
 
