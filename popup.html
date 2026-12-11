@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YT Music TV Kompakt</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup">
+    <header class="header">
+      <div class="brand">
+        <span class="dot" aria-hidden="true"></span>
+        <h1>YT Music TV Kompakt</h1>
+      </div>
+      <span id="status-pill" class="status-pill status-auto">Otomatik</span>
+    </header>
+
+    <main class="sections">
+      <section class="card" data-setting="mode">
+        <div class="card-head">
+          <span class="label">Mod</span>
+          <span class="hint">≤ 960px dar pencerede otomatik</span>
+        </div>
+        <div class="segmented" role="group" aria-label="Mod">
+          <button type="button" class="seg-btn" data-value="auto">Otomatik</button>
+          <button type="button" class="seg-btn" data-value="on">Açık</button>
+          <button type="button" class="seg-btn" data-value="off">Kapalı</button>
+        </div>
+      </section>
+
+      <section class="card" data-setting="fontScale">
+        <div class="card-head">
+          <span class="label">Yazı Boyutu</span>
+        </div>
+        <div class="segmented" role="group" aria-label="Yazı Boyutu">
+          <button type="button" class="seg-btn" data-value="normal">Normal</button>
+          <button type="button" class="seg-btn" data-value="large">Büyük</button>
+          <button type="button" class="seg-btn" data-value="xlarge">Çok Büyük</button>
+        </div>
+      </section>
+
+      <section class="card" data-setting="coverSize">
+        <div class="card-head">
+          <span class="label">Kapak Boyutu</span>
+        </div>
+        <div class="segmented" role="group" aria-label="Kapak Boyutu">
+          <button type="button" class="seg-btn" data-value="mini">Mini</button>
+          <button type="button" class="seg-btn" data-value="compact">Kompakt</button>
+          <button type="button" class="seg-btn" data-value="medium">Orta</button>
+        </div>
+      </section>
+
+      <section class="card" data-setting="sidebar">
+        <div class="card-head">
+          <span class="label">Sol Menü</span>
+        </div>
+        <div class="segmented" role="group" aria-label="Sol Menü">
+          <button type="button" class="seg-btn" data-value="hidden">Gizli</button>
+          <button type="button" class="seg-btn" data-value="narrow">Dar</button>
+          <button type="button" class="seg-btn" data-value="normal">Normal</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <button type="button" id="reset-btn" class="reset-btn">Varsayılanlara Sıfırla</button>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
