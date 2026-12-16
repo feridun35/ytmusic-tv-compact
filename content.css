@@ -833,6 +833,7 @@ html[data-ytm-tv="on"] ytmusic-player-bar:not(.top-player-bar)[player-page-open]
   justify-content: center !important;
 }
 
+html[data-ytm-tv="on"] ytmusic-player-bar:not(.top-player-bar) #right-controls .captions,
 html[data-ytm-tv="on"] ytmusic-player-bar:not(.top-player-bar)[player-page-open] #right-controls .expand-button,
 html[data-ytm-tv="on"] ytmusic-player-bar:not(.top-player-bar)[player-page-open] #right-controls #expanding-menu {
   display: none !important;
